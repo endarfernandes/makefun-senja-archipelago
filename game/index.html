@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENJA ARCHIPELAGO: Ring Runner</title>
+<style>
+  :root{
+    --ink:#0b1d2a; --panel:rgba(8,26,38,.82); --amber:#ffb454;
+    --teal:#37d0c4; --paper:#f4ead8; --muted:#9fb6c3;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--ink);overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center;
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--paper)}
+  #stage{position:relative;line-height:0}
+  canvas{display:block;background:var(--ink);border-radius:6px;
+    box-shadow:0 18px 60px rgba(0,0,0,.55);cursor:crosshair}
+  #fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;
+    text-align:center;line-height:1.5;padding:40px;background:var(--panel);border-radius:6px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="SENJA ARCHIPELAGO flight game"></canvas>
+  <div id="fallback">SENJA ARCHIPELAGO needs a desktop browser with canvas and JavaScript.<br>
+  Keyboard and mouse recommended: mouse steers, W/S throttle, C camera, H help.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
